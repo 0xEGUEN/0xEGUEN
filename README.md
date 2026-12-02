@@ -211,8 +211,10 @@ Open to collaborations, freelance projects, or conversations around web engineer
 | **Instagram** | [@eguen.2946](https://www.instagram.com/eguen.2946/) |
 | **Discord** | `.eguen` |
 
-<br/>
+---
 
 <div align="center">
+  <img src="https://count.getloli.com/@0xEGUEN?name=0xEGUEN&theme=booru-yuyuyui&padding=7&offset=0&scale=0.6&pixelated=0&darkmode=auto" alt="0xEGUEN Visitor Counter" />
+  <br/><br/>
   <sub>Happy coding — let's build something worth using.</sub>
 </div>
