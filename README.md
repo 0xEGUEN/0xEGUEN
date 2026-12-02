@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img width="100%" src="./assets/hero-dark.svg" alt="Adwa Fattur Rahman — Full-Stack Developer · UI/UX Designer · Kernel Tinkerer" />
+    <img width="100%" src="./assets/hero-dark.svg" alt="Adwa Fattur Rahman | Full-Stack Developer, UI/UX Designer, Kernel Tinkerer" />
   </picture>
 </a>
 
@@ -32,7 +32,7 @@
 
 ### About Me
 
-I build web applications end-to-end — from layout and interaction on the frontend to APIs and data models in the back — and spend my off-hours tinkering with Android kernels and building Discord bots out of sheer curiosity.
+I build web applications end-to-end, from layout and interaction on the frontend to APIs and data models in the back, and spend my off-hours tinkering with Android kernels and building Discord bots out of sheer curiosity.
 
 ```ts
 const adwa = {
@@ -70,7 +70,7 @@ const adwa = {
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/0xEGUEN/0xEGUEN.github.io">Personal Portfolio</a></strong>
-      <p>A modern, responsive portfolio site — hand-built with zero framework overhead.</p>
+      <p>A modern, responsive portfolio site, hand-built with zero framework overhead.</p>
       <p>
         <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
         &nbsp;·&nbsp;
@@ -216,5 +216,5 @@ Open to collaborations, freelance projects, or conversations around web engineer
 <div align="center">
   <img src="https://count.getloli.com/@0xEGUEN?name=0xEGUEN&theme=booru-yuyuyui&padding=7&offset=0&scale=0.6&pixelated=0&darkmode=auto" alt="0xEGUEN Visitor Counter" />
   <br/><br/>
-  <sub>Happy coding — let's build something worth using.</sub>
+  <sub>Happy coding. Let's build something worth using.</sub>
 </div>

@@ -2,9 +2,9 @@
 /**
  * Zero-dependency GitHub Profile SVG Generator for 0xEGUEN
  * Generates adaptive Dark & Light mode SVGs:
- *  1. stats-dark.svg / stats-light.svg   — GitHub Stats (with Rank Ring) + Most Used Languages
- *  2. streak-dark.svg / streak-light.svg — All-Time Total Contributions + Flame Ring Current Streak + Longest Streak
- *  3. activity-dark.svg / activity-light.svg — 52-Week Smooth Contribution Activity Graph
+ *  1. stats-dark.svg / stats-light.svg: GitHub Stats (with Rank Ring) + Most Used Languages
+ *  2. streak-dark.svg / streak-light.svg: All-Time Total Contributions + Flame Ring Current Streak + Longest Streak
+ *  3. activity-dark.svg / activity-light.svg: 52-Week Smooth Contribution Activity Graph
  */
 
 import { mkdir, writeFile } from "node:fs/promises";
