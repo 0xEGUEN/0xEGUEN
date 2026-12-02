@@ -32,18 +32,34 @@
 
 ### About Me
 
+<table>
+  <tr>
+    <td width="66%" valign="middle">
+
 I build web applications end-to-end, from layout and interaction on the frontend to APIs and data models in the back, and spend my off-hours tinkering with Android kernels and building Discord bots out of sheer curiosity.
 
 ```ts
 const adwa = {
   location:   "Semarang, Indonesia",
   focus:      "Web development, UI/UX, systems tinkering",
-  building:   ["Portfolio & blog with Astro", "Small tools that solve real problems"],
-  learning:   "Deeper TypeScript, backend architecture, Android kernel internals",
-  offDuty:    "Custom kernels, root solutions, and breaking things to learn how they work",
+  building:   [
+    "Portfolio & blog with Astro",
+    "Small tools that solve real problems",
+  ],
+  learning:   "Deeper TypeScript, backend architecture, Android kernels",
+  offDuty:    "Custom kernels, root solutions, breaking things to learn",
   philosophy: "Write code like poetry, design like an artist",
 };
 ```
+
+</td>
+    <td width="34%" align="center" valign="middle">
+      <img src="./assets/frieren-pixel.png" width="245" alt="Frieren pixel art reading a grimoire" />
+      <br/>
+      <sub><i>"Beyond Journey's End"</i></sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
