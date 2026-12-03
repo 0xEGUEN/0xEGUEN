@@ -1,236 +1,184 @@
 <div align="center">
 
-<a href="https://adwa.0xeguen.dev" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img width="100%" src="./assets/hero-dark.svg" alt="Adwa Fattur Rahman | Full-Stack Developer, UI/UX Designer, Kernel Tinkerer" />
-  </picture>
+# Adwa Fattur Rahman
+
+<a href="https://adwa.0xeguen.dev">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Full+Stack+Developer;UI%2FUX+Designer;Android+Kernel+Tinkerer" alt="Full Stack Developer · UI/UX Designer · Android Kernel Tinkerer" />
 </a>
 
-<br/>
+<p>
+  <em>Semarang, Indonesia · building clean, fast, and honest software</em>
+</p>
 
 <p>
   <a href="https://adwa.0xeguen.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-adwa.0xeguen.dev-161B22?style=flat-square&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:adwarahmant@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-161B22?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0D1117" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.instagram.com/eguen.2946/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@eguen.2946-161B22?style=flat-square&logo=instagram&logoColor=E4405F&labelColor=0D1117" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://wakatime.com/@0xEGUEN" target="_blank">
-    <img src="https://img.shields.io/badge/WakaTime-@0xEGUEN-161B22?style=flat-square&logo=wakatime&logoColor=white&labelColor=0D1117" alt="WakaTime" />
+    <img src="https://img.shields.io/badge/WakaTime-000000?style=for-the-badge&logo=wakatime&logoColor=white" alt="WakaTime" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=0xEGUEN&label=Views&color=161B22&style=flat-square" alt="Profile views" />
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=0xEGUEN&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 
 </div>
 
----
+<br/>
 
-### About Me
+## About Me
 
-<table>
-  <tr>
-    <td width="66%" valign="middle">
-
-I build web applications end-to-end, from layout and interaction on the frontend to APIs and data models in the back, and spend my off-hours tinkering with Android kernels and building Discord bots out of sheer curiosity.
+Saya membangun web dari ujung ke ujung dari layout dan interaksi di frontend sampai API dan data di belakangnya lalu menghabiskan sisa waktu ngulik kernel Android dan bikin bot Discord karena penasaran.
 
 ```ts
 const adwa = {
-  location:   "Semarang, Indonesia",
-  focus:      "Web development, UI/UX, systems tinkering",
-  building:   [
-    "Portfolio & blog with Astro",
-    "Small tools that solve real problems",
-  ],
-  learning:   "Deeper TypeScript, backend architecture, Android kernels",
-  offDuty:    "Custom kernels, root solutions, breaking things to learn",
+  location:  "Semarang, Indonesia",
+  focus:     "Web development, UI/UX, systems tinkering",
+  building:  ["Portfolio & blog with Astro", "Small tools that solve real problems"],
+  learning:  "Deeper TypeScript, backend architecture, Android kernel internals",
+  offDuty:   "Custom kernels, root solutions, and breaking things to learn how they work",
   philosophy: "Write code like poetry, design like an artist",
 };
 ```
 
-</td>
-    <td width="34%" align="center" valign="middle">
-      <img src="./assets/frieren-pixel.png" width="245" alt="Frieren pixel art reading a grimoire" />
-      <br/>
-      <sub><i>"Beyond Journey's End"</i></sub>
-    </td>
-  </tr>
-</table>
-
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <strong>Frontend</strong><br/>
-      <sub>Responsive, accessible interfaces engineered to stay fast on real devices.</sub>
+    <td align="center" width="33%">
+      <h3>Frontend</h3>
+      <p>Responsive, accessible interfaces that stay fast on real devices</p>
     </td>
-    <td width="33%" valign="top">
-      <strong>Backend</strong><br/>
-      <sub>Clean APIs and structured data models built to remain readable a year from now.</sub>
+    <td align="center" width="33%">
+      <h3>Backend</h3>
+      <p>APIs and data models built to be readable a year from now</p>
     </td>
-    <td width="33%" valign="top">
-      <strong>Design</strong><br/>
-      <sub>Visual systems and interactive prototypes grounded in how people actually use products.</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-### Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/0xEGUEN/0xEGUEN.github.io">Personal Portfolio</a></strong>
-      <p>A modern, responsive portfolio site, hand-built with zero framework overhead.</p>
-      <p>
-        <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
-        &nbsp;·&nbsp;
-        <a href="https://adwa.0xeguen.dev"><strong>Live Demo ↗</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/0xEGUEN/project-web-sejarah-">Web Sejarah</a></strong>
-      <p>An interactive history-learning web app with a typed, component-driven codebase.</p>
-      <p>
-        <code>TypeScript</code> <code>Vercel</code>
-        &nbsp;·&nbsp;
-        <a href="https://worlddev-nu.vercel.app"><strong>Live Demo ↗</strong></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/0xEGUEN/aplikasi-manajer-duit-2-fix">Money Manager</a></strong>
-      <p>Expense tracker designed for keeping personal spending organized and under control.</p>
-      <p>
-        <code>CSS</code> <code>JavaScript</code>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/0xEGUEN/aplikasi-manajer-duit-2-fix"><strong>Repository ↗</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/0xEGUEN/aplikasi-kasir">Aplikasi Kasir</a></strong>
-      <p>Database-backed point-of-sale application tailored for small-shop transactions.</p>
-      <p>
-        <code>HTML</code> <code>Database</code>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/0xEGUEN/aplikasi-kasir"><strong>Repository ↗</strong></a>
-      </p>
+    <td align="center" width="33%">
+      <h3>Design</h3>
+      <p>Visual systems and prototypes grounded in how people actually use things</p>
     </td>
   </tr>
 </table>
-
-<p align="right">
-  <sub><a href="https://github.com/0xEGUEN?tab=repositories"><strong>Explore all repositories →</strong></a></sub>
-</p>
-
----
-
-### Tech Stack
-
-<table>
-  <tr>
-    <td width="22%"><strong>Languages</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
-      <img src="https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
-      <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=1572B6" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Frontend &amp; Design</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Astro-161B22?style=flat-square&logo=astro&logoColor=BC52EE" alt="Astro" />
-      <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend &amp; Bots</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=white" alt="Express" />
-      <img src="https://img.shields.io/badge/Discord.js-161B22?style=flat-square&logo=discorddotjs&logoColor=5865F2" alt="Discord.js" />
-      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Systems &amp; Tooling</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
-      <img src="https://img.shields.io/badge/Android_/_Kernel-161B22?style=flat-square&logo=android&logoColor=3DDC84" alt="Android & Kernel" />
-      <img src="https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Bash" />
-      <img src="https://img.shields.io/badge/CMake-161B22?style=flat-square&logo=cmake&logoColor=064F8C" alt="CMake" />
-      <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/stats-light.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/stats-dark.svg" alt="Adwa Fattur Rahman's GitHub Stats and Most Used Languages" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/streak-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/streak-light.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/streak-dark.svg" alt="GitHub Contribution Streak for 0xEGUEN" />
-</picture>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/activity-light.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/activity-dark.svg" alt="52-week contribution activity graph for 0xEGUEN" />
-</picture>
+## Featured Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/snake.svg" alt="Contribution graph snake animation" />
-</picture>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/0xEGUEN/0xEGUEN.github.io">Personal Portfolio</a></h3>
+      <p>A modern, responsive portfolio site — hand-built, no framework overhead.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><a href="https://adwa.0xeguen.dev">Live demo →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/0xEGUEN/project-web-sejarah-">Web Sejarah</a></h3>
+      <p>An interactive history-learning web app with a typed, component-driven codebase.</p>
+      <p><code>TypeScript</code> <code>Vercel</code></p>
+      <p><a href="https://worlddev-nu.vercel.app">Live demo →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/0xEGUEN/aplikasi-manajer-duit-2-fix">Money Manager</a></h3>
+      <p>Expense tracker for keeping personal spending under control.</p>
+      <p><code>CSS</code> <code>JavaScript</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/0xEGUEN/aplikasi-kasir">Aplikasi Kasir</a></h3>
+      <p>Database-backed point-of-sale app for small-shop transactions.</p>
+      <p><code>HTML</code> <code>Database</code></p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/0xEGUEN?tab=repositories"><strong>See all repositories →</strong></a>
+</div>
+
+<br/>
+
+## Tech Stack
+
+<div align="center">
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frontend**
+
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend & Data**
+
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 </div>
 
----
+<br/>
 
-### Let's Connect
+## GitHub Analytics
 
-Open to collaborations, freelance projects, or conversations around web engineering, systems, and interface design.
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=0xEGUEN&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats for 0xEGUEN" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xEGUEN&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used languages" />
+</div>
 
-| Channel | Handle / Link |
-| :--- | :--- |
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/snake.svg" />
+    <img width="92%" src="https://raw.githubusercontent.com/0xEGUEN/0xEGUEN/output/snake.svg" alt="A snake eating my GitHub contribution graph" />
+  </picture>
+</div>
+
+<div align="center">
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=0xEGUEN&theme=github-dark&hide_border=true&area=true" alt="Contribution activity graph" />
+</div>
+
+<div align="center">
+  <a href="https://wakatime.com/@0xEGUEN" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=0xEGUEN&layout=compact&theme=github_dark&hide_border=true" alt="Weekly coding time by language, from WakaTime" />
+  </a>
+</div>
+
+<br/>
+
+## Let's Connect
+
+Terbuka untuk kolaborasi, project freelance, atau ngobrol soal tech dan desain.
+
+| | |
+|---|---|
 | **Email** | [adwarahmant@gmail.com](mailto:adwarahmant@gmail.com) |
 | **Portfolio** | [adwa.0xeguen.dev](https://adwa.0xeguen.dev) |
 | **Instagram** | [@eguen.2946](https://www.instagram.com/eguen.2946/) |
 | **Discord** | `.eguen` |
 
----
+<br/>
 
 <div align="center">
-  <img src="https://count.getloli.com/@0xEGUEN?name=0xEGUEN&theme=booru-yuyuyui&padding=7&offset=0&scale=0.6&pixelated=0&darkmode=auto" alt="0xEGUEN Visitor Counter" />
-  <br/><br/>
-  <sub>Happy coding. Let's build something worth using.</sub>
+  <sub>Happy coding — let's build something worth using.</sub>
 </div>
