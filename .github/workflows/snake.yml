@@ -2,8 +2,8 @@ name: Generate Profile SVGs & Snake
 
 on:
   schedule:
-    # Regenerate daily at 00:00 UTC so stats, activity graph, and snake stay fresh
-    - cron: "0 0 * * *"
+    # Auto-sync every 2 hours (at :15 to avoid GitHub's busy :00 cron queue)
+    - cron: "15 */2 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -28,16 +28,17 @@ jobs:
         run: node scripts/generate-stats.mjs
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
           OUT_DIR: dist
 
-      - name: Generate snake from contribution graph
+      - name: Generate snake synced with GitHub contribution graph
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?palette=github-light&color_snake=#0969da&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
+            dist/snake-dark.svg?palette=github-dark&color_snake=#58a6ff&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
 
       - name: Publish all generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
